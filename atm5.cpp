@@ -64,7 +64,8 @@ while(1)
 		printf("INVALID CHOICE!!!"); 
 		break; 
 	} 
-	}	
+	}
+	printf("hello");	
 	return 0; 
 }
 
